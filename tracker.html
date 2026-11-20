@@ -381,10 +381,11 @@ const GAMES = {
   aw: { title: "Alan Wake Remastered", platform: "PS5", hours: 12, steps: [
     "Episode 1 · Nightmare", "Episode 2 · Taken", "Episode 3 · Ransom", "Episode 4 · The Truth",
     "Episode 5 · The Clicker", "Episode 6 · Departure", "Special 1 · The Signal", "Special 2 · The Writer"] },
-  control: { title: "Control (+ AWE)", platform: "PS5", hours: 18, approx: true, companion: "companion.html?game=control",
+  control: { title: "Control (+ AWE)", platform: "PS5", hours: 18, approx: true,
     steps: [...numbered("Main mission", 10), "DLC · The Foundation", "DLC · AWE"] },
-  aw2: { title: "Alan Wake 2", platform: "PS5", hours: 20, approx: true, steps: numbered("Chapter", 18) },
+  aw2: { title: "Alan Wake 2", platform: "PS5", hours: 20, approx: true, companion: "companion.html?game=aw2", steps: numbered("Chapter", 18) },
 
+  gta6: { title: "GTA 6", platform: "PS5", hours: 40, approx: true, steps: numbered("Mission block", 10) },
   rdr2: { title: "Red Dead Redemption 2", platform: "PS5", hours: 50, companion: "rdr2.html", steps: [
     "Chapter 1 · Colter", "Chapter 2 · Horseshoe Overlook", "Chapter 3 · Clemens Point",
     "Chapter 4 · Saint Denis", "Chapter 5 · Guarma", "Chapter 6 · Beaver Hollow",
@@ -412,7 +413,7 @@ const GAMES = {
 const SLOTS = [
   { id: "main",     name: "Main",           color: "--s1", moment: "Evening at the TV",          queue: ["aw", "control", "aw2"],
     after: "Short breather (Signalis), then Metal Gear Solid 2 → 3 → 4" },
-  { id: "epic",     name: "Epic",           color: "--s2", moment: "Chill TV nights, one chapter at a time", queue: ["rdr2"],
+  { id: "epic",     name: "Epic",           color: "--s2", moment: "Chill TV nights, one chapter at a time", queue: ["gta6", "rdr2"],
     after: "Pick ONE: Witcher 3, Elden Ring, Zelda BotW → TotK or Like a Dragon" },
   { id: "handheld", name: "Handheld story", color: "--s3", moment: "In bed, story mood",          queue: ["dr1", "dr2", "wonder", "gravity", "catherine"],
     after: "Mario Odyssey (Switch 2)" },
@@ -438,7 +439,6 @@ const PARKED = [
 
 // Coming soon: countdown in Plan; from release day on, Home shows a banner until Claude sets the game up
 const RELEASES = [
-  { id: "gta6", title: "GTA 6", platform: "PS5", date: "2026-11-19", note: "Top priority, takes the Epic slot" },
 ];
 
 // Wishlist: games to buy and/or play later. want: "buy" (don't own it yet) or "play" (owned, not in the plan yet)

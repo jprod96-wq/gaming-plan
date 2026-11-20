@@ -78,3 +78,6 @@ Personal dashboard to finish games instead of growing the backlog.
 - 2026-11-03: Finished Alan Wake (liked). Control now active in Main, Alan Wake 2 next (order unchanged). Companion for Control requested.
 - 2026-11-03: Control companion: 30 side missions, 18 mods/forms, 16 Altered Items/Bureau Alerts, 26 collectible milestones/categories, 14 tips (control.fandom.com). Surge form removed (cut content). Linked from the Control card.
 - 2026-11-03: Removed the Alan Wake companion (link + companions/aw.js); restorable from git history.
+- 2026-11-20: Finished Control (liked). Alan Wake 2 now active in Main. Control Resonant (sequel) stays on the Wishlist, not out yet. Control companion link removed from the card; companions/control.js deleted (restorable from git history).
+- 2026-11-20: GTA 6 is out -> front of Epic (RDR2 paused, progress kept). Removed from Coming soon. Chapter list is approximate (10 blocks, adjust in the page).
+- 2026-11-20: Alan Wake 2 companion: 65 manuscript pages, 22 cult stashes, 17 nursery rhymes, 18 charms, 21 Words of Power upgrades, 21 lunchboxes, 27 echoes, 12 deer heads, 13 tips (alanwake.fandom.com). 8 verify entries (stash cl-3/bf-8, rhyme final-witchfinder, charms hammer/kalevala-knights, echoes cinema-late-1/2). Stash/rhyme tips contain puzzle solutions. Linked from the AW2 card.
