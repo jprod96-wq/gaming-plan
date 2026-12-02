@@ -330,7 +330,7 @@
     <h3 class="sec">🗺 Roadmap</h3>
     <div class="roadmap" id="roadmap"></div>
     <div class="plan" id="plan"></div>
-    <div class="friends">👥 <b>With friends:</b> Marvel Rivals · Fortnite · Fall Guys · Skate. Social time, no tracking and no guilt.
+    <div class="friends">👥 <b>With friends:</b> Marvel Rivals · Fortnite · Fall Guys · Skate · Dune: Awakening. Social time, no tracking and no guilt.
       If you catch yourself grinding a battle pass alone, that's your cue to boot up your main game instead.</div>
   </section>
 
@@ -384,6 +384,7 @@ const GAMES = {
   control: { title: "Control (+ AWE)", platform: "PS5", hours: 18, approx: true,
     steps: [...numbered("Main mission", 10), "DLC · The Foundation", "DLC · AWE"] },
   aw2: { title: "Alan Wake 2", platform: "PS5", hours: 20, approx: true, companion: "companion.html?game=aw2", steps: numbered("Chapter", 18) },
+  bond: { title: "007 First Light", platform: "PS5", hours: 12, approx: true, steps: numbered("Mission", 12) },
 
   gta6: { title: "GTA 6", platform: "PS5", hours: 40, approx: true, steps: numbered("Mission block", 10) },
   rdr2: { title: "Red Dead Redemption 2", platform: "PS5", hours: 50, companion: "rdr2.html", steps: [
@@ -411,7 +412,7 @@ const GAMES = {
 
 // after: what to pick once the slot's queue is empty
 const SLOTS = [
-  { id: "main",     name: "Main",           color: "--s1", moment: "Evening at the TV",          queue: ["aw", "control", "aw2"],
+  { id: "main",     name: "Main",           color: "--s1", moment: "Evening at the TV",          queue: ["aw", "control", "aw2", "bond"],
     after: "Short breather (Signalis), then Metal Gear Solid 2 → 3 → 4" },
   { id: "epic",     name: "Epic",           color: "--s2", moment: "Chill TV nights, one chapter at a time", queue: ["gta6", "rdr2"],
     after: "Pick ONE: Witcher 3, Elden Ring, Zelda BotW → TotK or Like a Dragon" },
